@@ -1,0 +1,19 @@
+singleton Theme 1.0 Theme.qml
+CalendarCard 1.0 CalendarCard.qml
+Card 1.0 Card.qml
+Dial 1.0 Dial.qml
+Floating 1.0 Floating.qml
+HermesCard 1.0 HermesCard.qml
+HomeCard 1.0 HomeCard.qml
+Label 1.0 Label.qml
+MissionClock 1.0 MissionClock.qml
+Mono 1.0 Mono.qml
+OrbitCard 1.0 OrbitCard.qml
+Pill 1.0 Pill.qml
+ProxmoxCard 1.0 ProxmoxCard.qml
+Stripe 1.0 Stripe.qml
+TelemetryCard 1.0 TelemetryCard.qml
+Tile 1.0 Tile.qml
+Txt 1.0 Txt.qml
+WeatherCard 1.0 WeatherCard.qml
+WorldMapBox 1.0 WorldMapBox.qml
